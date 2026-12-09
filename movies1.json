@@ -110,21 +110,21 @@
     },
     {
       "id": "12238",
-      "title": "Fast and Furious",
+      "title": "Fast and Furious 2001",
       "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQho53bpLLMWj2jdampLeRKPqSaumVEVJywT_EM7As9zw&s=10",
       "keys": [
         "action",
         "thriller"
       ],
-      "url": "http://130.193.166.120/Flussonic247/EnglishMovies1/2009/FastAndFurious-NoSub.mp4",
+      "url": "http://95.170.222.170/Flussonic247N/EnglishMovies1/2001/TheFastAndTheFurious-NoSub.mp4",
       "subtitles": [
         {
           "language": "Arabic",
-          "url": "http://95.170.222.170/Flussonic247/EnglishMovies-Subtitle/Ar/2009/FastAndFurious-Ar.srt"
+          "url": "http://95.170.222.170/Flussonic247N/EnglishMovies-Subtitle/Ku/2001/TheFastAndTheFurious-Ar.srt"
         },
         {
           "language": "Kurdish",
-          "url": "http://95.170.222.170/Flussonic247/EnglishMovies-Subtitle/Ku/2009/FastAndFurious-Ku.srt"
+          "url": "http://95.170.222.170/Flussonic247N/EnglishMovies-Subtitle/Ku/2001/TheFastAndTheFurious-Ku.srt"
         }
       ],
       "userAgent": "And$MyTV"
